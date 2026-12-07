@@ -39,6 +39,15 @@ git clone https://github.com/Neilda/ai-champion-kit.git
 cp -r ai-champion-kit/skills/* ~/.claude/skills/
 ```
 
+## Using ChatGPT, Copilot, Gemini or another AI tool
+
+These skills use SKILL.md, an open format that many AI tools now read. There are two ways in.
+
+1. **Your tool supports skills** (for example ChatGPT on some workspace plans, GitHub Copilot, Cursor, Codex or Gemini CLI): install the skill folder the way that tool's docs describe. The files don't need any changes.
+2. **It doesn't, or you're not sure:** open the skill's `SKILL.md` in the `skills/` folder, copy everything below the second `---` line, and paste it into the instructions of a Custom GPT, Gemini Gem, Copilot agent or project. Then chat with it normally. For **delegation-brief** and **maturity-check**, also add the file in their `references/` folder, either pasted in or uploaded as a knowledge file.
+
+I've tested these in Claude. They're plain-English instructions, so they should carry over, but two of them lean on features your tool may not have. **mini-app-builder** needs an AI that can build interactive apps (like Claude artifacts or ChatGPT Canvas), and **win-tracker** works best when the AI can create files.
+
 ## A few honest notes
 
 - These skills ask questions before they produce anything. That's on purpose. Generic input gets generic output.
