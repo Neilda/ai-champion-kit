@@ -22,13 +22,15 @@ New to all this? Start with **opportunity-finder**.
 ## Install in the Claude app (about 5 minutes)
 
 1. Download the `.zip` for each skill you want: [opportunity-finder](https://github.com/Neilda/ai-champion-kit/raw/main/downloads/opportunity-finder.zip), [delegation-brief](https://github.com/Neilda/ai-champion-kit/raw/main/downloads/delegation-brief.zip), [mini-app-builder](https://github.com/Neilda/ai-champion-kit/raw/main/downloads/mini-app-builder.zip), [win-tracker](https://github.com/Neilda/ai-champion-kit/raw/main/downloads/win-tracker.zip), [show-your-work-post](https://github.com/Neilda/ai-champion-kit/raw/main/downloads/show-your-work-post.zip), [maturity-check](https://github.com/Neilda/ai-champion-kit/raw/main/downloads/maturity-check.zip). Leave them zipped.
-2. In Claude (web or desktop), open **Settings** and find the **Skills** section. If you don't see it, turn on code execution in Settings first; skills need it.
-3. Choose **Upload skill** and pick one of the zips. Repeat for each skill.
+2. In Claude (web or desktop), click **Customize** in the left sidebar, then **Skills**.
+3. Click **+**, then **Create skill**, then **Upload a skill**, and pick one of the zips. Repeat for each skill.
 4. Start a new chat and try one of the phrases in the table above.
 
 Skills only load in chats you start after uploading them.
 
-Menu names in the Claude app change now and then. If a step doesn't match what you see, Anthropic's help center has the current instructions for uploading skills.
+If the upload doesn't work, check that file creation is turned on: **Settings → Capabilities → Create and edit files** (older layouts call it "Code execution and file creation"). Skills need it.
+
+Menu names in the Claude app change now and then. If a step doesn't match what you see, Anthropic's [help article on skills](https://support.claude.com/en/articles/12512180) has the current steps.
 
 ## Install in Claude Code
 
