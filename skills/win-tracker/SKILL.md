@@ -1,6 +1,10 @@
 ---
 name: win-tracker
 description: Log AI wins (time saved, quality gains, new capabilities) to a running log, and turn the log into a monthly impact summary leadership will read. Use when someone mentions saving time or doing something new with AI, wants to set up or add to a wins log, or needs to show AI's ROI or impact to their boss.
+license: CC-BY-4.0 (credit Neilda Pacquing Gagné, github.com/Neilda/ai-champion-kit)
+metadata:
+  author: Neilda Pacquing Gagné
+  source: https://github.com/Neilda/ai-champion-kit
 ---
 
 # Win Tracker

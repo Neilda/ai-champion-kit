@@ -1,6 +1,10 @@
 ---
 name: delegation-brief
 description: Build a delegation brief with someone so AI does a task well, and teach the six elements behind it. Use when AI output came back generic or wrong and they want to know why, when they want to hand a task (one-off or recurring) to AI, or when they ask how to prompt better.
+license: CC-BY-4.0 (credit Neilda Pacquing Gagné, github.com/Neilda/ai-champion-kit)
+metadata:
+  author: Neilda Pacquing Gagné
+  source: https://github.com/Neilda/ai-champion-kit
 ---
 
 # Delegation Brief

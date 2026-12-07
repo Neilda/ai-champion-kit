@@ -1,6 +1,10 @@
 ---
 name: opportunity-finder
 description: Find AI opportunities in real work and rank them. Use when someone wants to know what they could hand to AI in their own job, plans to interview a colleague or team about their workflows, is mid-interview and needs the next question, or has interview notes to turn into a ranked opportunity list.
+license: CC-BY-4.0 (credit Neilda Pacquing Gagné, github.com/Neilda/ai-champion-kit)
+metadata:
+  author: Neilda Pacquing Gagné
+  source: https://github.com/Neilda/ai-champion-kit
 ---
 
 # Opportunity Finder

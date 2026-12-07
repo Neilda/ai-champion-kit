@@ -1,6 +1,10 @@
 ---
 name: show-your-work-post
 description: Turn an AI workflow win into a short internal show-and-tell post (Slack, Teams, wiki, email) that makes colleagues think "I could do that too." Use when someone wants to share how they used AI at work, write up a win for a team channel, or get colleagues to adopt a workflow they just described.
+license: CC-BY-4.0 (credit Neilda Pacquing Gagné, github.com/Neilda/ai-champion-kit)
+metadata:
+  author: Neilda Pacquing Gagné
+  source: https://github.com/Neilda/ai-champion-kit
 ---
 
 # Show-Your-Work Post

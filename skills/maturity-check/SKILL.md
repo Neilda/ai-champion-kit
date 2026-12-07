@@ -1,6 +1,10 @@
 ---
 name: maturity-check
 description: Place a person and their company on the 7-stage path to becoming AI-native, then coach them to the next stage with concrete actions. Use when someone asks how AI-mature they or their org are, what to do next with AI at work, how to get their company using AI more, or wants a re-assessment to track progress.
+license: CC-BY-4.0 (credit Neilda Pacquing Gagné, github.com/Neilda/ai-champion-kit)
+metadata:
+  author: Neilda Pacquing Gagné
+  source: https://github.com/Neilda/ai-champion-kit
 ---
 
 # AI-Native Maturity Check

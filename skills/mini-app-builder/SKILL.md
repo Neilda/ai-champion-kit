@@ -1,6 +1,10 @@
 ---
 name: mini-app-builder
 description: Build a small working tool (an HTML or React artifact) shaped around one real, repeatable workflow, for someone other than the builder to use. Use when someone describes a recurring task and wants a tool for it (tracker, calculator, checklist, generator, intake form, simple dashboard), or asks to turn a process into something their team can open and use.
+license: CC-BY-4.0 (credit Neilda Pacquing Gagné, github.com/Neilda/ai-champion-kit)
+metadata:
+  author: Neilda Pacquing Gagné
+  source: https://github.com/Neilda/ai-champion-kit
 ---
 
 # Mini-App Builder
