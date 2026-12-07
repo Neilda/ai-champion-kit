@@ -26,7 +26,7 @@ Usually the win is already in the conversation — the user just described what 
 
 1. What was the task, and how was it done before? (the "before" is what makes the "after" land)
 2. What exactly did they do — tool, prompt, steps?
-3. What was the result — time saved, quality improved, something new possible? Rough numbers are fine; label estimates as estimates. Never inflate, and never invent a number the user didn't give.
+3. What was the result — time saved, quality improved, something new possible? Rough numbers are fine; label estimates as estimates. Use only numbers the user gave, at the size they gave them.
 
 Also ask (or infer) where it's being posted — Slack, Teams, email, wiki — and match length norms: chat posts ~150-250 words; wiki/email can run longer with the same structure.
 
@@ -56,7 +56,6 @@ Write the post as `show-your-work-<topic>.md`, ready to paste. If the target is 
 ## Guardrails
 
 - Scrub anything sensitive from prompts and screenshots-descriptions: client names, real figures, internal system names if the org is cautious. Ask if unsure — one "should this client name be in here?" beats a retracted post.
-- Don't oversell reliability. If the user says the output still needs review, the post says so.
 - If the win involves data or a tool the org hasn't approved, flag it to the user before polishing the post — a show-and-tell that triggers an IT incident sets adoption *back*. Point them to whatever AI-use policy their org has.
 
 ## After the post

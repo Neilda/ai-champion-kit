@@ -13,7 +13,7 @@ Turn a described workflow into a working tool someone can actually use, not just
 
 ## Why this shape
 
-Two failure modes, in opposite directions. Build too little and it's the same one-off chat artifact wearing a nicer border, useless the moment the workflow varies slightly from the demo. Build too much and it's a platform for a workflow with three users, over-engineered before anyone's touched it. The ladder names the real failure mode directly: building for an imagined user. Mini apps succeed when they encode a real, specific, weekly workflow. The fix is scoping tightly to the workflow one specific person actually does, not the general-purpose version of it.
+Built too small, it's a chat artifact that breaks the first time the workflow varies. Built too big, it's a platform for three users. Both come from building for an imagined user; scope to the one workflow a real person does every week.
 
 ## Step 1: Interview the workflow, not the feature request
 

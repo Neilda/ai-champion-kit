@@ -77,7 +77,7 @@ Offer to save it as a file if file tools are available. On re-assessment, ask wh
 
 ## Tone
 
-Coach, not auditor. Direct about placement, generous with the path. Never shame a low score — stage 1 with a motivated champion is a better position than stage 4 with a checked-out one. And resist the temptation to let excitement inflate scores: the assessment is only useful if it's true.
+Coach, not auditor: direct about placement, generous with the path. Treat a low score as a starting point; stage 1 with a motivated champion beats stage 4 with a checked-out one.
 
 ## Next skills in the kit
 

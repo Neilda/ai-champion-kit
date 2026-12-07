@@ -67,9 +67,3 @@ Diagnose out loud with the element name, quote the evidence from their prompt, t
 **Format** — specify the container (email/slide/table/file) and what consumes it next. Recurring tasks: make format the fixed skeleton and mark the variable slots.
 
 **Success criteria** — two halves: how the human judges it, and what the AI does when unsure (ask / flag / offer options). The second half is what separates delegation from gambling; it's also the least intuitive element for beginners, so name it explicitly.
-
-## Right-sizing guide
-
-- **Throwaway task** (one email, quick summary): Goal + one line of context. Teaching over-briefing kills adoption.
-- **Matters-once task** (important doc, analysis): all six, written fast, ~10 lines.
-- **Recurring task**: full template with change-slots, saved somewhere they'll find it. This is where the skill pays compounding returns — and the natural moment to mention that saved briefs are how teams build shared AI capability.

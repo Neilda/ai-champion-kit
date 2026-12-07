@@ -44,9 +44,8 @@ Then have them run the brief (or run it for them if appropriate) and compare aga
 
 ## Teaching craft
 
-- Name elements as you use them ("that's your Constraint") but keep it conversational — this is coaching, not a seminar. Six names, said naturally, stick; a lecture doesn't.
 - Their words beat your words: build the brief from what they actually say in the interview, and quote them back into it. A brief in their own voice is one they'll maintain.
-- Right-size the brief to the task. A quick email needs five lines; a recurring client deliverable earns a full template. Teaching people to over-brief trivial tasks kills the habit as surely as under-briefing kills the output.
+- Right-size the brief. Throwaway task: Goal plus one line of Context. Matters-once task: all six, about 10 lines. Recurring task: a full template with change-slots, saved where they'll find it. Over-briefing trivial tasks kills the habit as surely as under-briefing kills the output.
 - If they're skeptical ("shouldn't AI just know?"), run their original prompt and the brief side by side and let the output gap settle it.
 
 ## Next skills in the kit
