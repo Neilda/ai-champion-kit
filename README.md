@@ -56,6 +56,10 @@ I've tested these in Claude. They're plain-English instructions, so they should 
 - The win tracker and the opportunity finder lean conservative on numbers. Your CFO will thank you.
 - Check your company's AI policy before pasting in client or employee data. The skills flag sensitive data when they spot it, but they can't know your rules.
 
+## Get new skills by email
+
+I'm building more of these. [Sign up here](https://neilda.beehiiv.com) and you'll get them when they come out.
+
 ## Credit and license
 
 Made by Neilda Pacquing Gagné. [Find me on LinkedIn](https://www.linkedin.com/in/neildapacquing/).
